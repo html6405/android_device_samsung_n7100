@@ -74,7 +74,7 @@ PRODUCT_PACKAGES += \
     nfc.exynos4 \
     libnfc \
     libnfc_jni \
-    Nfc \
+    Exynos4Nfc \
     Tag
 
 # Camera
