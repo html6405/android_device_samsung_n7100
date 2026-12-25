@@ -10,7 +10,7 @@ allow init sysfs:file { setattr };
 allow init sysfs_batteryinfo:file setattr;
 allow init sysfs_cpuinfo:file { setattr open read write };
 allow init su_exec:file { execute getattr open read };
-allow init sysfs_lmkd:file setattr;
+allow init sysfs_lmkd:file create_file_perms;
 allow init sysfs_cpuinfo:file setattr;
 allow init self:capability sys_nice;
 allow init sysfs:lnk_file setattr;
