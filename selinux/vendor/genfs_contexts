@@ -1,0 +1,1 @@
+genfscon sysfs /devices/virtual/sec/sec_touchkey/keypad_enable u:object_r:sysfs_n7100_keypad_enable:s0
