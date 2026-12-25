@@ -18,7 +18,13 @@ LOCAL_PATH := device/samsung/n7100
 COMMON_PATH := device/samsung/smdk4412-common
 
 # Overlay
-DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay $(LOCAL_PATH)/overlay-dt2w
+
+PRODUCT_PACKAGES += power.n7100dt2w
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.power=n7100dt2w
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/n7100-dt2w.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/n7100-dt2w.rc \
+    $(LOCAL_PATH)/configs/sec_touchscreen.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/sec_touchscreen.kl
 
 # Screen density
 PRODUCT_AAPT_CONFIG := normal

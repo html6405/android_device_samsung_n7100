@@ -67,4 +67,4 @@ TARGET_LD_SHIM_LIBS += \
 # SELinux
 BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/n7100/selinux/vendor
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += device/samsung/n7100/selinux/public
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/samsung/n7100/selinux/private
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/samsung/n7100/selinux/privateBOARD_VENDOR_SEPOLICY_DIRS += device/samsung/n7100/selinux/dt2w/vendor
