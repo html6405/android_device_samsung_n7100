@@ -450,4 +450,7 @@
          devices where the display has be tuned to be power efficient in DOZE and/or DOZE_SUSPEND
          states. -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <string name="config_legacyDockStatePath" translatable="false">/sys/devices/virtual/switch/dock/state</string>
+    <integer name="config_legacyDockDeskState">3</integer>
+    <bool name="config_enableAnalogDockCallRoute">true</bool>
 </resources>
