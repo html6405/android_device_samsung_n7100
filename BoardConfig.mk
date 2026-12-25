@@ -55,6 +55,7 @@ TARGET_RECOVERY_FSTAB := device/samsung/n7100/rootdir/fstab.smdk4x12
 TARGET_RECOVERY_DENSITY := mdpi
 TARGET_USERIMAGES_USE_F2FS := true
 RECOVERY_FSTAB_VERSION := 2
+TARGET_RELEASETOOLS_EXTENSIONS := device/samsung/n7100/releasetools
 
 # assert
 TARGET_OTA_ASSERT_DEVICE := t03g,n7100,GT-N7100
@@ -69,5 +70,6 @@ TARGET_LD_SHIM_LIBS += \
 
 # SELinux
 BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/n7100/selinux/vendor
+BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/n7100/selinux/dt2w/vendor
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += device/samsung/n7100/selinux/public
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/samsung/n7100/selinux/privateBOARD_VENDOR_SEPOLICY_DIRS += device/samsung/n7100/selinux/dt2w/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/samsung/n7100/selinux/private
