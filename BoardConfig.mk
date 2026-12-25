@@ -18,6 +18,9 @@
 # by BoardConfigVendor.mk
 
 include device/samsung/smdk4412-common/BoardCommonConfig.mk
+BOARD_SEPOLICY_M4DEFS += target_exynos4_partition_layout=n7100
+
+BOARD_KERNEL_CMDLINE := $(filter-out console=%,$(BOARD_KERNEL_CMDLINE)) console=null
 
 TARGET_SPECIFIC_HEADER_PATH := device/samsung/n7100/include
 
